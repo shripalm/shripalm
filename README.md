@@ -6,6 +6,7 @@
 - 👀 I’m interested in AI, Cloud, Web Technology, and Automation tools
 - 🌱 I’m currently working on AI POCs
 - 🙌 Contact Me on my social media for any questions about my project
+- Founded <a href="https://onlinekapda.in"><img width=500 src="https://onlinekapda.in/favicon.ico"/> OnlineKapda.in</a>
 
 ## Reach Me:
 
